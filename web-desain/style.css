@@ -1,0 +1,84 @@
+body {
+    font-family: "poppins", sans-serif;
+}
+img{
+    width: 70.5px;
+    height: 50px;
+    margin-left: 50px;
+
+}
+.navbar {
+    padding: 20px 0 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul {
+    list-style-type: none;
+    display: flex;
+
+}
+.menu ul li a {
+    margin: 5px;
+    text-decoration: none;
+    font-size: small;
+margin-right: 50px;
+}
+.HK {
+    color: white;
+    background-color: #F1A204;
+    border-radius: 5px;
+    padding: 12px;
+}
+.BR {
+    color: #fd7c47;
+}
+
+.telah {
+    color: #f1a204;
+}
+.Kompetensi {
+  color: #0c084c;
+}
+.sekolah {
+    color: #0c084c;
+   font-family: "Poppins", Sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 26px;
+}
+.dengan {
+
+}
+
+.jurusan{
+    color:#687279 ;
+        font-family: "Poppins", Sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+}
+.lihat {
+        background-color: #02010100;
+    font-family: "Poppins", Sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;
+    fill: #0c084c;
+    color: #0c084c;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color:#0c084c;
+    border-radius: 5px 5px 5px 5px;
+     padding: 12px;
+}
+
+.daftar{
+        background-color: #F1A204;
+    font-family: "Poppins", Sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;
+    border-radius: 5px 5px 5px 5px;
+     padding: 12px;
+     color: white;
+}
